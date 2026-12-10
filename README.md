@@ -3,7 +3,6 @@
 **Judul lengkap:** Klasifikasi Intent Pertanyaan Mahasiswa pada Layanan Informasi Akademik Fakultas Sains dan Teknologi Menggunakan TF-IDF dan Support Vector Machine (SVM)
 
 **Nama:** I Gede Sathya Adi Wijaya (2313231015)
-
 **Universitas:** Universitas Hindu Negeri I Gusti Bagus Sugriwa Denpasar  
 **Fakultas:** Sains dan Teknologi  
 **Program Studi:** Informatika  
