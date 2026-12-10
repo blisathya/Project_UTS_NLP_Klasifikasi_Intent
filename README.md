@@ -1,4 +1,4 @@
-# Project UTS NLP – Klasifikasi Intent Pertanyaan Mahasiswa
+# Project UTS NLP – Klasifikasi Intent Pertanyaan Mahasiswa FAST
 
 **Judul lengkap:** Klasifikasi Intent Pertanyaan Mahasiswa pada Layanan Informasi Akademik Fakultas Sains dan Teknologi Menggunakan TF-IDF dan Support Vector Machine (SVM)
 
